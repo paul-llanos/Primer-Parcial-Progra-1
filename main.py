@@ -11,7 +11,7 @@ contraseña = ""
 inicio = 0
 
 print("=============================== \n")
-print("BIENVENIDO AL SISTEMA DE PROCESAMIENTO DE CONTRASEÑAS")
+print(f"BIENVENIDO AL SISTEMA DE PROCESAMIENTO DE CONTRASEÑAS")
 print("\n===============================")
 
 input("\nPresione Enter para continuar\n")
@@ -19,7 +19,7 @@ input("\nPresione Enter para continuar\n")
 while inicio != 9:
 
     print("=============================== \n")
-    print("\nMENU DE INICIO\n\n *elija la opcion que desee realizar (si es su primera vez debera marcar 1 primero)\n")
+    print(f"\nMENU DE INICIO\n\n *elija la opcion que desee realizar (si es su primera vez debera marcar 1 primero)\n")
     print("=============================== \n")
     print("1. Ingresar una contraseña")
     print("2. Nivel de seguridad de contraseña")
@@ -40,11 +40,11 @@ while inicio != 9:
         print("No debe tener un espacio al inicio, almenos una letra y al menos 8 caracteres\n")
         contraseña = input("ingrese su contraseña: ")
         while validacion_contraseña(contraseña) == False:
-            print("no debe tener un espacio al inicio, almenos una letra y al menos 8 caracteres\n")
+            print(f"no debe tener un espacio al inicio, almenos una letra y al menos 8 caracteres\n")
             contraseña = input("ingrese su contraseña: ")
         print(f"\n¡¡felicidades!! su contraseña: {contraseña} Es valida \n")
     elif contraseña_vacia(contraseña) == True:
-        print("\nPOR FAVOR PRIMERO DEBE INGRESAR UNA CONTRASEÑA\n")  
+        print(f"\nPOR FAVOR PRIMERO DEBE INGRESAR UNA CONTRASEÑA\n")  
 
   
     elif inicio == 2:

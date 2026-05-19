@@ -47,3 +47,7 @@ def contraseña_vacia(contrasena: str) -> bool:
     """
     if contrasena == "":
         return True
+
+
+
+

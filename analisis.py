@@ -89,7 +89,7 @@ def mostrar_contraseña_invertida(dato: str) -> None:
                 resultado directamente en la pantalla.
         """
     for i in range(len(dato) - 1, -1, -1):
-        print(dato[i], end="")
+        print(f"{dato[i]}", end="")
 
 
 def reporte_estadistico(dato: str) -> None:
@@ -150,9 +150,9 @@ def es_palindromo(dato: str) -> None:
     """
 
     if dato == dato[::-1]:
-        print("es palindromo")
+        print(f"es palindromo")
     else:
-        print("no es palindromo")
+        print(f"no es palindromo")
 
 
 def ordenar_caracteres(dato: str, orden: str) -> str:
